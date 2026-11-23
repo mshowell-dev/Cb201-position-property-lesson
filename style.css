@@ -15,7 +15,7 @@ body {
 .initial-position {
   position: absolute;
   top: 0px;
-  left: 100px;
+  left: 0px;
   z-index: -1;
   width: 192px;
   min-height: 96px;
