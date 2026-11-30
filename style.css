@@ -25,7 +25,7 @@ body {
   font-weight: 700;
 }
 
-.position-demo {
+/* .position-demo {
   width: 192px;
   min-height: 96px;
   padding: 1rem;
@@ -35,9 +35,9 @@ body {
   position: relative;
   top: 100px;
   left: 50px;
-}
+} */
 
-/* .position-demo {
+.position-demo {
   width: 192px;
   min-height: 96px;
   padding: 1rem;
@@ -46,8 +46,8 @@ body {
   font-weight: 700;
   position: fixed;
   top: 185px; 
-  left: 30px;
-} */
+  left: 32px;
+}
 
 /* .position-demo {
   width: 192px;

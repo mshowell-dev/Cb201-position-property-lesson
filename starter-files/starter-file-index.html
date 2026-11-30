@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS Position Property Code-Along</title>
+    <link rel="stylesheet" href="starter-file-style.css">
+  </head>
+  <body>
+    <h1>CSS Position Property Code-Along</h1>
+    <p>
+      You only need to edit <strong>starter-file-style.css</strong>. Find <code>.position-demo</code>,
+      change its <code>position</code> value, save, and watch the page.
+      The green box is the element. The grey box shows where it starts.
+    </p>
+    <p>Try each experiment, changing the position and other specified properties,then write down what you saw:</p>
+    <ol>
+      <li><strong>static:</strong> add <code>top: 150px; left: 40px;</code>. What happens?</li>
+      <li><strong>relative:</strong> keep those offsets. What stays behind?</li>
+      <li><strong>absolute:</strong> set <code>.position-demo</code> to
+        <code>position: absolute;</code> and add <code>top: 40px; left: 40px;</code>. With
+        <code>position: relative;</code> on <code>.demo-area</code>, what is the green box measuring from?
+        Then remove that position property from <code>.demo-area</code>. What happens and why?</li>
+      <li><strong>fixed:</strong> scroll the page. What does the box do?</li>
+      <li><strong>sticky:</strong> set <code>top: 0;</code> and scroll. When does it stick?</li>
+      <li><strong>Bonus:</strong> use <code>fixed</code> to center the box in the middle of the window.
+        Hint: <code>top: 50%; left: 50%;</code> and then <code>translate: -50% -50%;</code></li>
+    </ol>
+    <div class="demo-area">
+      <div class="initial-position">Initial position</div>
+      <div class="position-demo">Element</div>
+    </div>
+  </body>
+</html>

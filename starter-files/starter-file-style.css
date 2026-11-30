@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  padding: 2rem;
+  color: #222;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+/* ---------- PROVIDED: the stage ----------
+   Light grey area. It is tall so the page can scroll
+   (you need that to see fixed and sticky).
+   Experiment 3 asks you to remove "position: relative" from here. */
+.demo-area {
+  position: relative;
+  isolation: isolate;
+  min-height: 180vh;
+  background-color: #f5f5f5;
+}
+
+/* ---------- PROVIDED: the starting-spot marker ----------
+   Grey box that shows where the element starts.
+   It stays put so you can see how far the element moves. */
+.initial-position {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: -1;
+  width: 192px;
+  min-height: 96px;
+  padding: 1rem;
+  background: #e5e5e5;
+  color: #666;
+  font-weight: 700;
+}
+
+/* ---------- YOUR TURN: the green element ----------
+   The look (size, color, text) is done for you.
+   You change only the position. */
+.position-demo {
+  width: 192px;
+  min-height: 96px;
+  padding: 1rem;
+  background: #39a852;
+  color: white;
+  font-weight: 700;
+
+  /* Change this value for each experiment:
+     static, relative, absolute, fixed, sticky */
+  position: fixed;
+
+  /* Add top, right, bottom, left (or translate) below this line. */
+
+}
