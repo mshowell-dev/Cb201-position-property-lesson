@@ -84,7 +84,7 @@ Ask each question *before* you reveal the answer. Expected answers are in parent
 - Q10. "What happens when the parent or `initial-position` scrolls out of view?" (The sticky element goes with it.)
 
 
-## 7. Common mistakes and misconceptions
+## 6. Common mistakes and misconceptions
 
 | What students think or do | What actually happens | How to respond |
 |---|---|---|
@@ -101,7 +101,7 @@ Ask each question *before* you reveal the answer. Expected answers are in parent
 | `justify-content` or `align-items` does nothing. | The parent is missing `display: flex`. | Check the parent first. |
 | Mixing up `justify-content` and `align-items`. | Which one does what depends on `flex-direction`. | Use the hallway metaphor. Flip row and column in the playground. |
 
-## 8. Review Questions
+## 7. Review Questions
 
 **Review Questions**
 - Q12. "Pick the right value: a small badge in the corner of a video thumbnail." (Thumbnail is `relative`, badge is `absolute`.)
